@@ -70,8 +70,5 @@ Misclassification Model/
 - All company-specific and sensitive information has been removed.
 - The main logic is in `ensemble.py` (training) and `inference.py` (prediction).
 
-## Pre-trained Model for Buy/Sell Farming Products
-A pre-trained model for classifying buy and sell farming product posts is available for purchase. This model achieved **90.85% accuracy** and is capable of classifying highly imbalanced data with **45+ classes**. [Get the pre-trained model here.](https://drive.google.com/file/d/11E4SZHDEKsTB2SbRnzzN3xMl5S4rg1D4/view?usp=sharing)
-
 ## License
 MIT
